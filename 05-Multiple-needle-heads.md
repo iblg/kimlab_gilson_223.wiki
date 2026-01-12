@@ -1,0 +1,5 @@
+# Multiple experiments
+
+If desired to sample from multiple, slow-flow experiments simultaneously, you can use the multi-needle head whose plans are in the multiple_needle_head file of the repo. These plans are written in `OpenScad`, a coding-like CAD software (free). These can be rendered as .stl files for 3D printing. Unfortunately, it is not possible to create engineering drawings directly from OpenScad, so if you want to make the materials in a machine shop, you will have to adapt them.
+
+The most important parameter is the attachment between the 223's arm and whatever you are using to hold the needle. This needs to fit rather exactly. This module is contained in the file `three_needle_head.scad` as the `attachment_module`. Users wishing to design their own attachments should include the `attachment_module` in their own code as a starting point.
