@@ -15,7 +15,7 @@ and hit enter.
 ## Navigating to your (existing) code
 You can navigate through File Explorer, and then open a Git Bash window in that current folder, but I recommend navigating using Git Bash.
 
-The syntax is a little obscure, but you can find a basic list [here](https://mally.stanford.edu/~sr/computing/basic-unix.html).
+The syntax is a little obscure, but you can find a basic list [here](https://mally.stanford.edu/~sr/computing/basic-unix.html). 
 
 1. With Git Bash open, enter `cd`. This will return you to the home location (in case you opened Git Bash in another location).
 
@@ -43,3 +43,8 @@ The code provided by Gilson is written in 32-bit Python, which is extremely outd
 
 ## Where to find existing functions
 Existing general purpose functions exist at `/c/Users/uvcom/dev/kimlab_gilson_223/src/kimlab_gilson_223`. Documentation is rather sparse currently (2026/03), but the code is written in a verbose and hopefully user-friendly manner. Since the fundamental functions in `basic_gsioc.py` take strings as arguments, many of the other functions return the command string that will make the machine do the desired movement.
+
+## Logging
+By default, every time a method in the `kimlab_gilson_223` Python package is run, a log file is saved at `/c/Users/uvcom/OneDrive/Desktop/gilson223_logs`.
+This provides a time stamped record of what commands were passed to the instrument.
+> Currently (2026/03), human-style verbose logging is not supported, but we are working on it.
