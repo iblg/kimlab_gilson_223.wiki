@@ -34,16 +34,24 @@ to list everything that is in the current folder.
 to run the program.
 5. Sit back and enjoy.
 
+# Installation
+Should you wish to install this package on a computer other than the Kim Lab Lenovo computer, simply clone the repo. 
+Navigate into it in your terminal program, and enter
+`python -m pip install -e .`
+
 # Writing new code
 
 ## General principles
 The functions that mediate between the code and the instrument are contained in the file `basic_gsioc.py`. Each one takes in a string as an argument, converts it to some kind of machine language, and passes it on to the instrument. These were provided to us by Gilson. All the other `.py` files were written by Kim Lab members (mostly Ian Billinge). 
 
-The code provided by Gilson is written in 32-bit Python, which is extremely outdated. This means that everything has to be written in 32-bit python. MAny common packages (numpy, matplotlib, etc) are difficult to install in a 32-bit version (if not impossible). Code should minimize use of outside packages and prioritize native Python syntax. If you need to do data manipulations or visualizations, create a new Micromamba environment.
+The code provided by Gilson is written in 32-bit Python, which is extremely outdated. This means that everything has to be written in 32-bit python. Many common packages (numpy, matplotlib, etc) are difficult to install in a 32-bit version (if not impossible). Code should minimize use of outside packages and prioritize native Python syntax. If you need to do data manipulations or visualizations, create a new Micromamba environment.
 
 ## Where to find existing functions
 Existing general purpose functions exist at `/c/Users/uvcom/dev/kimlab_gilson_223/src/kimlab_gilson_223`. Documentation is rather sparse currently (2026/03), but the code is written in a verbose and hopefully user-friendly manner. Since the fundamental functions in `basic_gsioc.py` take strings as arguments, many of the other functions return the command string that will make the machine do the desired movement.
 
+## Importing `kimlab_gilson_223` functions into your Python file
+As long as you are operating in the `gsioc-win-32` environment (or any other conda or mamba environment where you have gone through the above installation instructions), the package will be installed. Simply import as you would a particular function from another package. For example,
+`from kimlab_gilson_223.move import move_to_home`
 ## Logging
 By default, every time a method in the `kimlab_gilson_223` Python package is run, a log file is saved at `/c/Users/uvcom/OneDrive/Desktop/gilson223_logs`.
 This provides a time stamped record of what commands were passed to the instrument.
