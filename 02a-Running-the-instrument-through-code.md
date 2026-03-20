@@ -8,7 +8,8 @@ Code has to be run inside a Micromamba environment. Micromamba is a package mana
 2. Type
 `micromamba activate gsioc-win-32` 
 and hit enter.
-3. If you get no error messages, you have successfully activated the environment!
+> Git Bash, like other Unix terminal programs, allows `tab` to autocomplete. So if you type `micromamba activate g` and hit `tab`, it will autocomplete. The same goes for when you are navigating around different folders. Tab to complete is your friend!
+3. If you get no error messages, you have successfully activated the environment.
 > If you close the Git Bash window (or open another Git Bash window), the environment will not be active. Follow the above steps to activate it again.
 
 ## Navigating to your (existing) code
