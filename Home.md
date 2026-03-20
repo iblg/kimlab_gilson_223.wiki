@@ -36,6 +36,8 @@ Shasha Yang
 
 Rilyn Todd
 
+Claire Chouinard
+
 ## Human safety considerations
 
 There are three major risks associated with this instrument: chemical exposure, pinches/crushes, and needle sticks.
