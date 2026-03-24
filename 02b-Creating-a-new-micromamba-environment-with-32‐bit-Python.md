@@ -1,5 +1,8 @@
 The installation of 32-bit Python into a micromamba environment proved rather tricky. If the Kimlab Lenovo computer's gsioc-win-32 environment ever develops problems, or similar software needs to be installed elsewhere, follow these instructions (for installing 32-bit Python onto a 64-bit Windows computer).
-# 32-Bit Python Installation Instructions Using `micromamba`
+
+# 32-Bit Python Installation Instructions Using `micromamba` (Recommended)
+I apparently was able to create a 32-bit Python using a micromamba environment, but I forgot how. Maybe ask an AI.
+
 # 32-Bit Python Installation Instructions Using `venv`
 1. Go to Python.org/downloads. Download a 32-bit distribution of Python 3.
 2. Install the Python interpreter by navigating to the folder containing the interpreter (in my case, it was at `C:\Users\admin\Downloads\Python-3.13.5-32.exe`) and double-clicking it.
