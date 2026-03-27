@@ -1,5 +1,7 @@
 It is posible to run the Kimlab Gilson 223 through Python scripts. 
 ## SAFETY NOTE
+There is currently no digital twin for python-based coding. Consequently, the only way to test out your run sequence is to execute it with the robot. *This comes with a high probability of crashes.* While testing, it is *required* to disconnect the needle from the robotic arm by unscrewing the single thumbscrew holding the needle assembly to the arm. Only after the full sequence has been tested is it acceptable to reattach the needles.
+
 Commands may be ignored if they are received _while_ the robot is moving. To avoid unintended consequences, `wait_for_movement_to_complete` commands (or `sleep` commands) to prevent the code from sending the next command before the robot is ready to receive it. 
 
 # Running existing code
