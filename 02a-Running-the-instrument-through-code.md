@@ -1,6 +1,7 @@
 It is posible to run the Kimlab Gilson 223 through Python scripts. 
 ## SAFETY NOTE
-There is currently no digital twin for python-based coding. Consequently, the only way to test out your run sequence is to execute it with the robot. *This comes with a high probability of crashes.* While testing, it is *required* to disconnect the needle from the robotic arm by unscrewing the single thumbscrew holding the needle assembly to the arm. Only after the full sequence has been tested is it acceptable to reattach the needles.
+There is currently no digital twin for python-based coding. Consequently, the only way to test out your run sequence is to execute it with the robot. **This comes with a high probability of crashes.** While testing, it is **required** to disconnect the needle from the robotic arm by unscrewing the single thumbscrew holding the needle assembly to the arm. Only after the full sequence has been tested is it acceptable to reattach the needles.
+>This bug was found when the robot was given the `move_to_home` function, which returns the robot arm to its home position at low speed. During its low speed movement, the next command arrived and was ignored, and the needles descended to low z position, crashing the instrument. If your waste position is at the home position, using the `move_to_xy(0,0)` command will allow faster movement.
 
 Commands may be ignored if they are received _while_ the robot is moving. To avoid unintended consequences, use `wait_for_movement_to_complete` commands (or `sleep` commands) to prevent the code from sending the next command before the robot is ready to receive it. 
 
@@ -44,8 +45,6 @@ Navigate into it in your terminal program. Activate your micromamba environment,
 `python -m pip install -e .`
 
 # Writing new code
-
-This bug was found when the robot was given the `move_to_home` function, which returns the robot arm to its home position at low speed. During its low speed movement, the next command arrived and was ignored, and the needles descended to low z position, crashing the instrument.
 
 ## General principles
 The functions that mediate between the code and the instrument are contained in the file `basic_gsioc.py`. Each one takes in a string as an argument, converts it to some kind of machine language, and passes it on to the instrument. These were provided to us by Gilson. All the other `.py` files were written by Kim Lab members (mostly Ian Billinge). 
