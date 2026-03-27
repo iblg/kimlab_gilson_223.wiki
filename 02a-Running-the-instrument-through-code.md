@@ -40,7 +40,7 @@ to run the program.
 
 # Installation
 Should you wish to install this package on a computer other than the Kim Lab Lenovo computer, simply clone the repo. 
-Navigate into it in your terminal program, and enter
+Navigate into it in your terminal program. Activate your micromamba environment, and enter
 `python -m pip install -e .`
 
 # Writing new code
